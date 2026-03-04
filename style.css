@@ -1,0 +1,56 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.content
+{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.slider__section
+{
+    height: 500px;
+    width: 500px;
+    overflow: hidden;
+}
+.slider
+{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+    transition: .2s all ease;
+}
+.slider__img
+{
+    height: 100%;
+    width: 100%;
+
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.pages
+{
+    display: flex;
+    gap: 20px;
+}
+.button__section
+{
+    display: flex;
+    gap: 20px;
+}
+button
+{
+    padding: 20px;
+    border-radius: 15px;
+    border: none;
+    background-color: rgb(62, 121, 35);
+    font-size: 26px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #fff;
+}
